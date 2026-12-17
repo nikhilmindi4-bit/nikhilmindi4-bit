@@ -6,7 +6,13 @@
 
 I have 4.5+ years of experience supporting enterprise IT and cloud infrastructure. I manage Windows and Linux systems, monitor cloud services, and automate routine maintenance. My work also covers identity management, endpoint protection, backups and disaster recovery.
 
-## Selected projects
+## Featured project · [CloudWatch alarm handoff](https://github.com/nikhilmindi4-bit/nikhilmindi4-bit/tree/main/cloudwatch-handoff)
+
+I built a Python tool that turns alarm notifications into a shift report. In a simulated checkout incident, it separates recurring errors from duplicate alerts and flags missing database metrics for investigation.
+
+[Read the sample report](https://github.com/nikhilmindi4-bit/nikhilmindi4-bit/blob/main/cloudwatch-handoff/REPORT.md) · [Explore the incident walkthrough and tests](https://github.com/nikhilmindi4-bit/nikhilmindi4-bit/tree/main/cloudwatch-handoff)
+
+## More projects
 
 | Project | What it does |
 | --- | --- |
