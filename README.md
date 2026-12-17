@@ -1,36 +1,23 @@
-# 👋 Hi, I'm Nikhil Mindi
+# Nikhil Mindi
 
-System Administrator with 4.5+ years of experience supporting enterprise IT and cloud infrastructure across AWS and Azure environments. Experienced in cloud operations, monitoring, security, backup & disaster recovery, and automation. Hands-on with Windows and Linux administration, Active Directory, and Office 365.
+**System Administrator · AWS & Azure · Infrastructure Automation**
 
----
+[LinkedIn](https://www.linkedin.com/in/nikhil-mindi-0277191aa) · [AWS Certified SysOps Administrator – Associate](https://www.credly.com/badges/bdd2593a-ce24-4baa-b3cb-b1ec17915bf8/public_url)
 
-## 🛠 Technical Skills
-- **Cloud:** AWS (EC2, RDS, S3, IAM, CloudWatch), Azure (Virtual Machines, Azure AD, Backup)
-- **System Administration:** Windows Server, Linux, Active Directory, GPO, DNS, DHCP
-- **Security:** SentinelOne, Carbon Black, MFA, IAM
-- **Monitoring & Tools:** CloudWatch, SolarWinds, SCCM, ServiceNow
-- **Automation:** Bash scripting, Cron jobs, PowerShell
+I have 4.5+ years of experience supporting enterprise IT and cloud infrastructure. I manage Windows and Linux systems, monitor cloud services, and automate routine maintenance. My work also covers identity management, endpoint protection, backups and disaster recovery.
 
----
+## Selected projects
 
-## 🏆 Certifications
-- **AWS Certified SysOps Administrator – Associate**  
-  Amazon Web Services (AWS)  
-  🔗 Verification: https://www.credly.com/badges/bdd2593a-ce24-4baa-b3cb-b1ec17915bf8/public_url
+| Project | What it does |
+| --- | --- |
+| [EC2 with Terraform](https://github.com/nikhilmindi4-bit/terraform-ec2-aws) | Provisions an encrypted EC2 instance with regional image selection and optional SSH access. |
+| [Linux log cleanup](https://github.com/nikhilmindi4-bit/linux-log-cleanup-automation) | Previews expired logs before deletion and tests retention rules in an isolated directory. |
+| [Python password generator](https://github.com/nikhilmindi4-bit/Password_genarator) | Generates passwords locally using Python’s secrets module, with tests for invalid inputs and output length. |
 
----
+## Technical skills
 
-## 📂 Featured Projects (in progress)
-- 🔹 Linux automation scripts for monitoring and maintenance
-- 🔹 AWS CloudWatch alarms and backup strategies
-- 🔹 PowerShell scripts for Active Directory administration
-
-> 🚧 Repositories are being actively updated to reflect real-world infrastructure work.
-
----
-
-## 📫 Connect with Me
-- LinkedIn: https://www.linkedin.com/in/nikhil-mindi-0277191aa
-- GitHub: https://github.com/nikhilmindi4-bit
-
-
+- **Cloud operations** — AWS EC2, RDS, S3, IAM and CloudWatch, Azure Virtual Machines and Azure Backup
+- **Systems and identity** — Windows Server, Linux, Active Directory, Microsoft Entra ID, Group Policy, DNS, DHCP and Microsoft 365
+- **Endpoint protection** — SentinelOne, Carbon Black and multi-factor authentication
+- **Monitoring and service management** — SolarWinds, SCCM and ServiceNow
+- **Automation** — PowerShell, Bash, cron, Python and Terraform
